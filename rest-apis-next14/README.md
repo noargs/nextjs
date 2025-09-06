@@ -1,10 +1,17 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
+## Getting Started.    
 
 First, run the development server:     
     
-- Create following directory structure `app/api/users` (our url in browser will automatically follow the directory structure as `api/user/`) and place the code in `route.ts` which is the only name accepted by Next.JS. 
+- Create following directory structure `app/api/users` (our url in browser will automatically follow the directory structure as `http://localhost:3000/api/user/`) and place the code in `route.ts` which is the only name accepted by Next.JS.    
+```ts
+import { NextResponse } from "next/server";
+
+export const GET = () => {
+  return new NextResponse("This is my first api.");
+}
+```
 
 ```bash
 npm run dev
@@ -16,7 +23,13 @@ pnpm dev
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000/api/users](http://localhost:3000/api/users) with your browser to see the result.     
+     
+### Setup MongoDB     
+    
+- install `npm install mongodb` and `npm install mongoose`
+- `.env` created and contain mongo url `MONGODB_URI="mongodb://localhost:27017/"`.  
+- create folder in root level and file `lib/db.ts`    
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 

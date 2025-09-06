@@ -12,4 +12,7 @@
 ✔ Would you like to use Turbopack? (recommended) … No / [Yes]
 ✔ Would you like to customize the import alias (`@/*` by default)? … [No] / Yes
 ```    
+     
+- Install `Tabnine AI` from VScode's extension. 
+- Install `Console Ninja` from VScode's extension
 
